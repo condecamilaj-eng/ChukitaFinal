@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chukita Sushi - Venta de Sushi Online</title>
+    <meta name="description" content="Pedí sushi fresco online en Chukita Sushi. Combos Tokio y Osaka, hamburguesa de sushi, pancho de sushi, ensaladas y dumplings en José C. Paz, San Miguel y alrededores.">
+
+    <!-- Google Fonts: Cabin -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <!-- Botón lateral desplegable -->
+    <button type="button" id="btn-menu-lateral" class="btn-menu-lateral" aria-label="Abrir menú de navegación" aria-expanded="false">
+        ☰ Menú
+    </button>
+
+    <!-- Menú desplegable lateral -->
+    <nav id="nav-lateral" class="nav-lateral" aria-label="Navegación principal">
+        <a href="#menu">Menú</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#comentarios">Reseñas</a>
+        <a href="#contacto">Pedido online</a>
+    </nav>
+
+    <!-- Banner gigante directo arriba -->
+    <div class="banner">
+        <img src="imagenes/Chukitas.jpg" alt="Banner de Chukita Sushi">
+    </div>
+
+    <!-- Contenido Principal -->
+    <main>
+        <!-- Sección de Bienvenida -->
+        <section id="nosotros">
+            <h2>El mejor sushi fresco en la puerta de tu casa</h2>
+            <p>Disfrutá de piezas únicas preparadas al momento con ingredientes de la más alta calidad. Pedí tus rolls, combos y especialidades favoritas de forma rápida y sencilla.</p>
+            <div class="eventos-box">
+                <p><strong>Creamos momentos inolvidables para:</strong> Eventos • Cumpleaños • Juntadas • Reuniones</p>
+            </div>
+        </section>
+
+        <!-- Sección de Productos / Menú -->
+        <section id="menu">
+            <h2>Nuestro Menú</h2>
+            <p id="mensaje-estado" class="estado-texto" aria-live="polite"></p>
+            <!-- Menú renderizado dinámicamente desde productos.json -->
+            <div id="menu-container" class="projects-container"></div>
+        </section>
+
+        <!-- Sección de Reseñas de Clientes -->
+        <section id="comentarios" aria-labelledby="titulo-comentarios">
+            <h2 id="titulo-comentarios">Reseñas de nuestros clientes</h2>
+            <p class="subtitulo-seccion">Opiniones de quienes ya pidieron en José C. Paz, San Miguel y alrededores.</p>
+
+            <!-- Reseñas renderizadas dinámicamente desde app.js -->
+            <div id="lista-comentarios" class="comentarios-grid" aria-live="polite"></div>
+        </section>
+
+        <!-- Sección de Carrito y Pedidos -->
+        <section id="contacto" class="pedido-section">
+            <h2>Hacé tu Pedido Online</h2>
+            <p>Elegí tus combos o especialidades, revisá tu carrito y completá tus datos de entrega.</p>
+
+            <!-- Resumen del Carrito guardado en localStorage -->
+            <div class="carrito-box" aria-live="polite">
+                <div class="carrito-top">
+                    <h3>Tu Carrito</h3>
+                    <button type="button" id="btn-vaciar" class="btn-vaciar">Vaciar</button>
+                </div>
+                <div id="carrito-lista"></div>
+                <p id="carrito-total" class="carrito-total">Total: $0</p>
+            </div>
+
+            <form id="pedido-form" class="pedido-form">
+                <label for="nombre">Nombre y Apellido:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+
+                <label for="telefono">Teléfono de contacto:</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej: 1128160233" required>
+
+                <label for="direccion">Dirección de entrega:</label>
+                <input type="text" id="direccion" name="direccion" placeholder="Calle, número, entre calles y localidad" required>
+
+                <label for="mensaje">Aclaraciones (opcional):</label>
+                <textarea id="mensaje" name="mensaje" rows="3" placeholder="Ej: Sin palta por favor."></textarea>
+
+                <button type="submit" id="btn-enviar" class="btn-enviar">Confirmar Pedido</button>
+            </form>
+
+            <div id="resultado-pedido" class="resultado-box" role="status" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <!-- Pie de página con toda la información -->
+    <footer>
+        <div class="footer-info">
+            <p><strong>Zona de entrega:</strong> José C. Paz, San Miguel y alrededores</p>
+            <p><strong>Teléfono / Pedidos:</strong> 1128160233</p>
+            <p><strong>Horarios:</strong> Martes a Domingo de 19:30 a 23:30 hs (Lunes cerrado)</p>
+            <p><strong>Instagram:</strong> <a href="https://www.instagram.com/chukitasushi/" target="_blank" rel="noopener noreferrer">@chukita.sushi</a></p>
+            <p class="footer-copy">
+                &copy; 2026 Chukita Sushi. Creamos momentos inolvidables para Eventos • Cumpleaños • Juntadas • Reuniones. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

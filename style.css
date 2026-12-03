@@ -1,0 +1,442 @@
+/* 1. Estilo */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cabin', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #d5c6c6;
+    color: #392c2c;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h2, h3 {
+    font-family: 'Cabin', sans-serif;
+}
+
+/* 2. Botón lateral y Menú desplegable */
+.btn-menu-lateral {
+    position: fixed;
+    top: 18px;
+    right: 20px;
+    z-index: 1000;
+    background-color: #0f0000;
+    color: #ffffff;
+    border: 2px solid #e74c3c;
+    border-radius: 8px;
+    padding: 0.65rem 1.15rem;
+    font-family: 'Cabin', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    transition: background-color 0.25s, transform 0.2s;
+}
+
+.btn-menu-lateral:hover,
+.btn-menu-lateral:focus {
+    background-color: #e74c3c;
+    transform: scale(1.03);
+}
+
+.nav-lateral {
+    position: fixed;
+    top: 72px;
+    right: 20px;
+    z-index: 999;
+    background-color: #0f0000;
+    border: 2px solid #e74c3c;
+    border-radius: 8px;
+    padding: 0.5rem 0;
+    min-width: 195px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.nav-lateral.abierto {
+    display: flex;
+}
+
+.nav-lateral a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.7rem 1.2rem;
+    font-weight: 500;
+    font-size: 0.98rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-lateral a:hover,
+.nav-lateral a:focus {
+    background-color: #e74c3c;
+    color: #ffffff;
+}
+
+/* 3. Banner */
+.banner {
+    width: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+/* 4. Main */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* 5. Secciones Generales */
+section {
+    background: #ffffff;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #1a1a1a;
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #eeeeee;
+    padding-bottom: 0.5rem;
+}
+
+.eventos-box {
+    margin-top: 1.5rem;
+    border-top: 1px solid #eeeeee;
+    padding-top: 1rem;
+}
+
+.estado-texto,
+.subtitulo-seccion {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 1.2rem;
+}
+
+/* 6. Combos */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.project-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.project-card h3 {
+    color: #c0392b;
+    margin-top: 5px;
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.project-card p {
+    font-size: 0.95rem;
+    color: #4a3b3b;
+}
+
+.price {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-top: 10px;
+}
+
+.price-proximamente {
+    color: #666;
+    font-size: 1.05rem;
+}
+
+.btn-agregar {
+    margin-top: 0.8rem;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.65rem 1rem;
+    border-radius: 5px;
+    font-family: 'Cabin', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.btn-agregar:hover,
+.btn-agregar:focus {
+    background-color: #c0392b;
+}
+
+.btn-agregar.agregado {
+    background-color: #1e7e34;
+}
+
+/* 7. Reseñas de Clientes */
+.comentarios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.comentario-card {
+    background-color: #faf7f7;
+    border: 1px solid #e5d8d8;
+    border-left: 4px solid #e74c3c;
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+.comentario-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.45rem;
+    font-size: 0.95rem;
+}
+
+.comentario-rating {
+    font-weight: 700;
+    color: #c0392b;
+    font-size: 0.88rem;
+}
+
+.comentario-texto {
+    font-size: 0.94rem;
+    color: #392c2c;
+}
+
+/* 8. Carrito y Formulario de Pedidos */
+.pedido-section h2 {
+    text-align: center;
+    border-bottom: none;
+    margin-bottom: 0.5rem;
+}
+
+.pedido-section > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.carrito-box {
+    background-color: #f9f6f6;
+    border: 1px solid #e2d5d5;
+    border-radius: 6px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.carrito-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+}
+
+.btn-vaciar {
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Cabin', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e8dddd;
+    font-size: 0.95rem;
+}
+
+.carrito-item button {
+    padding: 0.2rem 0.55rem;
+    margin-left: 0.3rem;
+    border: 1px solid #ccc;
+    background: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Cabin', sans-serif;
+    font-weight: 700;
+}
+
+.carrito-total {
+    text-align: right;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-top: 0.8rem;
+}
+
+.pedido-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pedido-form label {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #333;
+    margin-bottom: -0.5rem;
+}
+
+.pedido-form input,
+.pedido-form textarea {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Cabin', sans-serif;
+    font-size: 0.98rem;
+}
+
+.pedido-form input:focus,
+.pedido-form textarea:focus {
+    outline: none;
+    border-color: #e74c3c;
+}
+
+.btn-enviar {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 1rem;
+    font-family: 'Cabin', sans-serif;
+    font-size: 1.08rem;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 0.5rem;
+}
+
+.btn-enviar:hover,
+.btn-enviar:focus {
+    background-color: #c0392b;
+}
+
+.resultado-box {
+    margin-top: 1rem;
+    padding: 0.9rem;
+    border-radius: 5px;
+    display: none;
+}
+
+.resultado-box.ok {
+    display: block;
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.resultado-box.error {
+    display: block;
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+/* 9. carrito visual */
+.toast-carrito {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background-color: #0f0000;
+    color: #ffffff;
+    border: 2px solid #e74c3c;
+    border-radius: 8px;
+    padding: 0.75rem 1.25rem;
+    font-family: 'Cabin', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 1100;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.toast-carrito.visible {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* 10. Footer */
+footer {
+    background-color: #0f0000;
+    color: white;
+    padding: 2rem 0;
+    border-top: 4px solid #e74c3c;
+}
+
+.footer-info {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 1rem;
+    font-size: 0.95rem;
+}
+
+.footer-info a {
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 15px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+    .banner img {
+        height: 240px;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+}

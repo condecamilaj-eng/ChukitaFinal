@@ -1,0 +1,74 @@
+[
+  {
+    "id": "tokio-40",
+    "nombre": "Combo Tokio (40 piezas)",
+    "descripcion": "5 New York Philadelphia, 5 Tropical, 5 Niguiri, 5 Barcelona, 5 Napoli, 5 Crispy, 5 Hot Langos, 5 Apaltado.",
+    "precio": 46000,
+    "imagen": "imagenes/40piezas.png",
+    "alt": "Combo Tokio de 40 piezas",
+    "disponible": true
+  },
+  {
+    "id": "osaka-30",
+    "nombre": "Combo Osaka (30 piezas)",
+    "descripcion": "5 New York Philadelphia, 5 Hot York Philadelphia, 5 Barcelona, 5 Niguiri, 5 Dos Salmón.",
+    "precio": 35000,
+    "imagen": "imagenes/30piezas.png",
+    "alt": "Combo Osaka de 30 piezas",
+    "disponible": true
+  },
+  {
+    "id": "osaka-20",
+    "nombre": "Combo Osaka (20 piezas)",
+    "descripcion": "5 Hot New York Philadelphia, 5 New York, 5 Niguiri de Salmón, 5 Barcelona.",
+    "precio": 27000,
+    "imagen": "imagenes/20piezas.png",
+    "alt": "Combo Osaka de 20 piezas",
+    "disponible": true
+  },
+  {
+    "id": "hamburguesa-sushi",
+    "nombre": "Hamburguesa de Sushi",
+    "descripcion": "Pan de arroz crocante al panko, relleno de salmón fresco, palta, queso crema y salsa teriyaki.",
+    "precio": 14500,
+    "imagen": "imagenes/hamburguesa-sushi.jpg",
+    "alt": "Hamburguesa de sushi con arroz crocante y salmón",
+    "disponible": true
+  },
+  {
+    "id": "pancho-sushi",
+    "nombre": "Pancho de Sushi",
+    "descripcion": "Roll estilo pancho envuelto en nori y arroz, con langostinos, queso crema, verdeo y topping crocante.",
+    "precio": 12500,
+    "imagen": "imagenes/pancho-sushi.jpg",
+    "alt": "Pancho de sushi con langostinos y topping crocante",
+    "disponible": true
+  },
+  {
+    "id": "ensaladas",
+    "nombre": "Ensaladas",
+    "descripcion": "Base de arroz o hojas verdes, salmón o langostinos, palta, pepino, zanahoria, sésamo y aderezo cítrico.",
+    "precio": 13000,
+    "imagen": "imagenes/ensaladas.jpg",
+    "alt": "Ensalada fresca de Chukita Sushi",
+    "disponible": true
+  },
+  {
+    "id": "dumplings",
+    "nombre": "Dumplings",
+    "descripcion": "Empanaditas orientales al vapor o doradas a la plancha, rellenas de cerdo y vegetales con salsa de soja.",
+    "precio": 11500,
+    "imagen": "imagenes/dumplings.jpg",
+    "alt": "Dumplings orientales servidos con salsa",
+    "disponible": true
+  },
+  {
+    "id": "postres",
+    "nombre": "Postres y Dulces",
+    "descripcion": "Estamos preparando el cierre perfecto para tu cena. Opciones dulces que no te vas a querer perder.",
+    "precio": 0,
+    "imagen": "imagenes/Proximamente.jpeg",
+    "alt": "Postres Chukita Sushi próximamente",
+    "disponible": false
+  }
+]
